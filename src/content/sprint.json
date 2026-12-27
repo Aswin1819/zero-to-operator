@@ -1,0 +1,36 @@
+[
+  { "title": "Week 1: Listen", "goal": "Learn to ask and stay quiet. You are not selling anything yet.", "days": [
+    { "task": "Pick one product you could honestly recommend. Write who it helps and with what, in one sentence.", "min": 30 },
+    { "task": "Record a 10-minute chat with a friend about their work, with permission. Time how much you talked.", "min": 30 },
+    { "task": "Write 10 open questions about one problem. Remove any that can be answered yes or no.", "min": 30 },
+    { "task": "Ask a shop owner or office worker how they handle that problem today. Take notes. Sell nothing.", "min": 40 },
+    { "task": "Hold a conversation where you repeat back the last point before every new question.", "min": 30 },
+    { "task": "Listen to one recorded sales call. Mark each question as situation, problem, implication or payoff.", "min": 45 },
+    { "task": "Review the week: list five phrases real people used to describe the problem.", "min": 30 } ] },
+  { "title": "Week 2: Shape", "goal": "Turn what you heard into an offer and a short pitch.", "days": [
+    { "task": "Score your offer on the four value levers. Improve the weakest one.", "min": 40 },
+    { "task": "Write a 30-second pitch: hook, pain, proof, ask. Cut it to 80 words.", "min": 40 },
+    { "task": "Record the pitch 10 times. Keep only the last take.", "min": 30 },
+    { "task": "Say it in three tones: curious, certain, relaxed. Ask someone which one they believed.", "min": 30 },
+    { "task": "Write your cold-call opener and say it aloud 20 times.", "min": 30 },
+    { "task": "Role-play five objections with a partner. Pause two seconds before each answer.", "min": 45 },
+    { "task": "Give your pitch to three people. Ask each to repeat it. Fix whatever they got wrong.", "min": 45 } ] },
+  { "title": "Week 3: Reach out", "goal": "Make real contact every day and count everything.", "days": [
+    { "task": "Build a list of 30 people or companies, with one true reason to contact each.", "min": 60 },
+    { "task": "Send 5 personal messages. Log each one.", "min": 45 },
+    { "task": "Make 5 calls or visit 3 businesses. Aim for five clear answers, yes or no.", "min": 60 },
+    { "task": "Send 5 more messages with a different first line. Compare replies.", "min": 45 },
+    { "task": "Make 10 calls. Write down the exact words of every objection.", "min": 75 },
+    { "task": "Follow up everyone from day 16. Add something useful, not “just checking in”.", "min": 40 },
+    { "task": "Review your numbers: contacts, replies, conversations. Find the biggest drop.", "min": 30 } ] },
+  { "title": "Week 4: Close and repeat", "goal": "Ask for commitments and build a routine that lasts.", "days": [
+    { "task": "Rewrite the message or opener at the biggest drop. Send 10.", "min": 60 },
+    { "task": "Hold one full discovery conversation. End with a dated next step.", "min": 60 },
+    { "task": "Make 10 calls. Ask for a specific day and time each time it fits.", "min": 75 },
+    { "task": "Write a one-page proposal in the prospect's own words. Have a friend cut a third.", "min": 60 },
+    { "task": "Ask for the sale, trial or referral directly. Then stay silent until they answer.", "min": 45 },
+    { "task": "Contact three people who said no. Ask what would have made it a yes.", "min": 40 },
+    { "task": "Do a full day: 10 messages, 10 calls, all follow-ups, log everything.", "min": 120 },
+    { "task": "Turn your best story into a short case: problem, what you did, true result.", "min": 45 },
+    { "task": "Write a one-page review: your numbers, best script, weakest skill, next 30 days.", "min": 60 } ] }
+]

@@ -1,0 +1,57 @@
+---
+title: CAC, LTV, payback and churn
+summary: Is each customer worth what it cost to win them? Four numbers and one calculator.
+tags: [Finance]
+drill: 30
+quiz:
+  - q: ARPU is ₹1,000 a month, gross margin is 50% and monthly churn is 5%. What is LTV?
+    options: ["₹20,000", "₹10,000", "₹5,000"]
+    answer: 1
+    why: 1,000 × 0.5 ÷ 0.05 = ₹10,000. Using revenue instead of gross margin would double it wrongly.
+  - q: LTV:CAC is 6:1 but payback takes 26 months. What's the risk?
+    options: ["None. Six is above three", "You could run out of cash while waiting", "Churn must be zero"]
+    answer: 1
+    why: The ratio says it's worth it in the end. Payback says how long you must fund it.
+---
+
+If it costs ₹6,000 to win a customer who brings in ₹1,200 before leaving, selling more makes things worse. You'd be surprised how many companies find that out late.
+
+## Four numbers
+
+| Name | Plain meaning | Formula |
+|---|---|---|
+| CAC | Cost to win one customer | Sales and marketing spend ÷ new customers |
+| Churn | Share of customers who leave each month | Lost this month ÷ customers at the start |
+| LTV | Gross profit from one customer before they leave | ARPU × gross margin ÷ churn |
+| Payback | Months to earn back CAC | CAC ÷ (ARPU × gross margin) |
+
+ARPU is average revenue per user, or per account.
+
+<UnitEconomics />
+
+## Try this
+
+1. Load **Leaky bucket**. It's the same business as Healthy SaaS, with 9% churn instead of 2%. LTV falls from ₹1,00,000 to about ₹22,000.
+2. Now cut CAC in half. Then undo that and cut churn in half instead. Compare the LTV and lifetime.
+3. Load **Discount trap** and see what happens if customers leave before they've paid back what they cost.
+
+## Where 3:1 and 12 months come from
+
+The investor David Skok popularised two guidelines for software companies: LTV should be more than three times CAC, and CAC should be recovered in under 12 months. He calls them only guidelines, and says that early companies often miss them. <Cite id="skok" t="P" />
+
+Use them as a prompt to ask questions, not as a pass mark.
+
+## Four ways people fool themselves
+
+- **Leaving out salaries.** CAC includes the salespeople, not only the ads.
+- **Using revenue instead of gross margin.** This inflates LTV.
+- **Trusting early churn.** With 20 customers and three months of history, you don't know your churn yet.
+- **Averaging everyone.** Small customers may be losing money while large ones hide it. Split them.
+
+<Callout kind="note" title="Why the junior salesperson should care">
+You control part of each number. Better qualification lowers churn. Referrals lower CAC. Selling the yearly plan shortens payback. That's a strong thing to say in a pay review.
+</Callout>
+
+## Do this today
+
+Estimate the four numbers for the company you work for or want to join. Write down which ones you guessed. Those are your questions for the founder.

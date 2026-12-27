@@ -1,0 +1,22 @@
+[
+  {"group": "Sales and pitching", "items": [
+    {"title": "SPIN Selling", "by": "Neil Rackham, 1988", "why": "The question framework in lesson 02.02, with the research behind it.", "care": "The examples are old and lean towards large corporate deals."},
+    {"title": "$100M Offers", "by": "Alex Hormozi, 2021", "why": "A quick way to improve an offer before you discount it.", "care": "Based mostly on the author's own businesses. The guarantees he suggests need cash behind them."},
+    {"title": "Way of the Wolf", "by": "Jordan Belfort, 2017", "why": "Useful on tone and on finding out what a buyer doubts.", "care": "The author was convicted of fraud. Read lesson 07.16 first."},
+    {"title": "Talk-to-listen ratio", "by": "Gong, updated 2025", "url": "https://www.gong.io/blog/talk-to-listen-conversion-ratio", "why": "Call data on how much sellers talk.", "care": "The company sells the tool that measures it."}
+  ]},
+  {"group": "Courage and careers", "items": [
+    {"title": "Rejection Proof", "by": "Jia Jiang, 2015", "why": "A light, encouraging read before you start outreach.", "care": "One person's experience, not a study."},
+    {"title": "How to Start with No Money?", "by": "BroMafia, in Malayalam, 11 minutes", "url": "https://www.youtube.com/watch?v=NqV6jFThZ6g", "why": "The video this course grew from. Good on order of steps and on starting now.", "care": "Its reply-rate and three-year millionaire promises have no evidence behind them that we could find."}
+  ]},
+  {"group": "Startups and customers", "items": [
+    {"title": "The Mom Test", "by": "Rob Fitzpatrick", "why": "Short and practical on asking questions people can't lie to."},
+    {"title": "Do Things that Don't Scale", "by": "Paul Graham, 2013", "url": "https://paulgraham.com/ds.html", "why": "Why early founders should win customers by hand.", "care": "Written by an investor in the companies he describes."},
+    {"title": "7 Rejections", "by": "Brian Chesky, 2015", "url": "https://medium.com/p/7d894cbaa084", "why": "The emails from investors who turned Airbnb down."}
+  ]},
+  {"group": "Numbers", "items": [
+    {"title": "SaaS Metrics 2.0", "by": "David Skok", "url": "https://www.forentrepreneurs.com/saas-metrics-2/", "why": "The clearest long explanation of CAC, LTV and payback.", "care": "Written for subscription software. Other businesses work differently."},
+    {"title": "Slack's S-1", "by": "SEC filing, 2019", "url": "https://www.sec.gov/Archives/edgar/data/1764925/000162828019004786/slacks-1.htm", "why": "Read the summary and the risk factors. Companies must admit problems here that they leave out of interviews."},
+    {"title": "Freshworks' S-1", "by": "SEC filing, 2021", "url": "https://www.sec.gov/Archives/edgar/data/1544522/000162828021017717/freshworkss-1.htm", "why": "The same exercise with a company that began in India."}
+  ]}
+]

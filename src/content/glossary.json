@@ -1,0 +1,367 @@
+[
+ {
+  "term": "Accelerator",
+  "def": "A higher commission rate for sales above 100% of quota.",
+  "lesson": "compensation"
+ },
+ {
+  "term": "Account executive (AE)",
+  "def": "The salesperson who runs meetings and closes deals.",
+  "lesson": "why-sales"
+ },
+ {
+  "term": "ARPU",
+  "def": "Average revenue per user or account, usually per month.",
+  "lesson": "unit-economics"
+ },
+ {
+  "term": "ARR",
+  "def": "Annual recurring revenue. The yearly value of current subscriptions.",
+  "lesson": "unit-economics"
+ },
+ {
+  "term": "B2B",
+  "def": "Business to business. Selling to companies rather than to consumers.",
+  "lesson": "go-to-market"
+ },
+ {
+  "term": "Base salary",
+  "def": "The fixed part of your pay, whatever you sell.",
+  "lesson": "compensation"
+ },
+ {
+  "term": "Bootstrapping",
+  "def": "Growing with customers' and founders' money, without outside investors.",
+  "lesson": "bootstrap-vs-vc"
+ },
+ {
+  "term": "Bottom-up adoption",
+  "def": "A few staff start using a tool, and the company pays later once it has spread.",
+  "lesson": "slack"
+ },
+ {
+  "term": "Burn rate",
+  "def": "How much more cash a company spends than it receives each month.",
+  "lesson": "bootstrap-vs-vc"
+ },
+ {
+  "term": "CAC",
+  "def": "Customer acquisition cost. Sales and marketing spend divided by new customers won.",
+  "lesson": "unit-economics"
+ },
+ {
+  "term": "Cadence",
+  "def": "A planned series of follow-ups with set gaps and a clear end.",
+  "lesson": "follow-up"
+ },
+ {
+  "term": "Cap",
+  "def": "A limit on how much commission you can earn.",
+  "lesson": "compensation"
+ },
+ {
+  "term": "Cash flow",
+  "def": "Money moving in and out of the bank, which is different from profit.",
+  "lesson": "profit-vs-cash"
+ },
+ {
+  "term": "Champion",
+  "def": "Someone inside the customer's company who argues for you when you're not there.",
+  "lesson": "figma"
+ },
+ {
+  "term": "Churn",
+  "def": "The share of customers, or revenue, that you lose in a period.",
+  "lesson": "unit-economics"
+ },
+ {
+  "term": "Clawback",
+  "def": "Commission you must return if a customer cancels or doesn't pay.",
+  "lesson": "compensation"
+ },
+ {
+  "term": "Cliff",
+  "def": "The first stretch of a vesting schedule, during which nothing vests. Often 12 months.",
+  "lesson": "equity"
+ },
+ {
+  "term": "Closing",
+  "def": "Getting a clear commitment to buy.",
+  "lesson": "discovery-questions"
+ },
+ {
+  "term": "Cold call",
+  "def": "A call to someone who isn't expecting it and doesn't know you.",
+  "lesson": "cold-calls"
+ },
+ {
+  "term": "Commission",
+  "def": "Pay that depends on what you sell.",
+  "lesson": "compensation"
+ },
+ {
+  "term": "CRM",
+  "def": "Customer relationship management. The shared record of contacts, deals and next steps.",
+  "lesson": "crm-habits"
+ },
+ {
+  "term": "CTA",
+  "def": "Call to action. The one thing you ask someone to do next.",
+  "lesson": "pitch-structure"
+ },
+ {
+  "term": "Deferred revenue",
+  "def": "Money a customer has paid for something you haven't delivered yet.",
+  "lesson": "profit-vs-cash"
+ },
+ {
+  "term": "Dilution",
+  "def": "Your share gets smaller because the company creates new shares.",
+  "lesson": "equity"
+ },
+ {
+  "term": "Discovery",
+  "def": "The part of a sale where you find out about the problem before offering anything.",
+  "lesson": "discovery-vs-pitching"
+ },
+ {
+  "term": "Down round",
+  "def": "Raising money at a lower valuation than last time.",
+  "lesson": "bootstrap-vs-vc"
+ },
+ {
+  "term": "Equity",
+  "def": "Ownership of part of a company.",
+  "lesson": "equity"
+ },
+ {
+  "term": "ESOP",
+  "def": "Employee stock option plan. A scheme that gives staff the right to buy shares.",
+  "lesson": "equity"
+ },
+ {
+  "term": "Exercise price",
+  "def": "The fixed price you pay to turn an option into a share.",
+  "lesson": "equity"
+ },
+ {
+  "term": "Exit",
+  "def": "When owners turn shares into cash, by a sale or a listing.",
+  "lesson": "bootstrap-vs-vc"
+ },
+ {
+  "term": "Freemium",
+  "def": "A free version for everyone, and a paid one for those who need more.",
+  "lesson": "slack"
+ },
+ {
+  "term": "Gatekeeper",
+  "def": "The person who decides whether you reach the decision-maker. Treat them as a colleague.",
+  "lesson": "cold-calls"
+ },
+ {
+  "term": "Gross margin",
+  "def": "The share of revenue left after the direct costs of delivery.",
+  "lesson": "profit-vs-cash"
+ },
+ {
+  "term": "GTM",
+  "def": "Go-to-market. The plan for who you sell to, how you reach them and who does the selling.",
+  "lesson": "go-to-market"
+ },
+ {
+  "term": "Hook",
+  "def": "The first line of a pitch, which shows who it's for.",
+  "lesson": "pitch-structure"
+ },
+ {
+  "term": "Implication question",
+  "def": "A question about what a problem leads to or costs.",
+  "lesson": "spin-and-sandler"
+ },
+ {
+  "term": "Inbound",
+  "def": "Customers come to you, often through content or search.",
+  "lesson": "hubspot"
+ },
+ {
+  "term": "IPO",
+  "def": "Initial public offering. The first sale of a company's shares to the public.",
+  "lesson": "bootstrap-vs-vc"
+ },
+ {
+  "term": "Lead",
+  "def": "A person or company that might buy.",
+  "lesson": "pipeline-math"
+ },
+ {
+  "term": "Liquidation preference",
+  "def": "An investor's right to be paid before ordinary shareholders when a company is sold.",
+  "lesson": "equity"
+ },
+ {
+  "term": "Liquidity (marketplace)",
+  "def": "Enough buyers and sellers that most people find a match quickly.",
+  "lesson": "airbnb"
+ },
+ {
+  "term": "LTV",
+  "def": "Lifetime value. The gross profit expected from a customer before they leave.",
+  "lesson": "unit-economics"
+ },
+ {
+  "term": "Moat",
+  "def": "Whatever makes it hard for a rival to copy you or take your customers.",
+  "lesson": "how-to-read-a-case"
+ },
+ {
+  "term": "MVP",
+  "def": "Minimum viable product. The smallest thing that tests your riskiest assumption.",
+  "lesson": "mvp-scoping"
+ },
+ {
+  "term": "Net dollar retention",
+  "def": "Revenue now from last year's customers, compared with what they paid then. Above 100% means they spend more over time.",
+  "lesson": "slack"
+ },
+ {
+  "term": "Objection",
+  "def": "A reason someone gives for not going ahead.",
+  "lesson": "objections"
+ },
+ {
+  "term": "Open core",
+  "def": "The basic product is open source, and extra features are paid.",
+  "lesson": "odoo"
+ },
+ {
+  "term": "OTE",
+  "def": "On-target earnings. Base plus variable pay if you hit your full quota.",
+  "lesson": "compensation"
+ },
+ {
+  "term": "Outbound",
+  "def": "You contact the customers first.",
+  "lesson": "go-to-market"
+ },
+ {
+  "term": "P&L",
+  "def": "Profit and loss statement. Revenue, costs and profit over a period.",
+  "lesson": "profit-vs-cash"
+ },
+ {
+  "term": "Payback period",
+  "def": "Months needed to earn back the cost of winning a customer.",
+  "lesson": "unit-economics"
+ },
+ {
+  "term": "Pipeline",
+  "def": "All your open deals and their stages.",
+  "lesson": "pipeline-math"
+ },
+ {
+  "term": "Pipeline coverage",
+  "def": "The value of open deals divided by your target.",
+  "lesson": "pipeline-math"
+ },
+ {
+  "term": "Pivot",
+  "def": "A change in product, customer or business model, based on what you've learned.",
+  "lesson": "slack"
+ },
+ {
+  "term": "Product-led growth",
+  "def": "The product itself brings in, converts and expands customers.",
+  "lesson": "figma"
+ },
+ {
+  "term": "Prospect",
+  "def": "A lead who fits what you sell.",
+  "lesson": "pipeline-math"
+ },
+ {
+  "term": "Pump-and-dump",
+  "def": "A fraud: push a share price up with false claims, then sell.",
+  "lesson": "belfort"
+ },
+ {
+  "term": "Qualification",
+  "def": "Checking whether a prospect has the problem, the money, the authority and a date.",
+  "lesson": "discovery-questions"
+ },
+ {
+  "term": "Quota",
+  "def": "The sales target you're expected to reach.",
+  "lesson": "compensation"
+ },
+ {
+  "term": "Ramp",
+  "def": "The period in which a new salesperson has a lower target while learning.",
+  "lesson": "compensation"
+ },
+ {
+  "term": "Runway",
+  "def": "How many months of cash are left at the current loss.",
+  "lesson": "reality-check"
+ },
+ {
+  "term": "SDR",
+  "def": "Sales development representative. Finds prospects and books meetings.",
+  "lesson": "why-sales"
+ },
+ {
+  "term": "Secondary sale",
+  "def": "Existing shares are sold from one owner to another. The company gets no new money.",
+  "lesson": "bootstrap-vs-vc"
+ },
+ {
+  "term": "SPIN",
+  "def": "Four kinds of question: situation, problem, implication and need-payoff.",
+  "lesson": "spin-and-sandler"
+ },
+ {
+  "term": "Switching cost",
+  "def": "The effort, money or risk of moving to a rival product.",
+  "lesson": "odoo"
+ },
+ {
+  "term": "Take rate",
+  "def": "The percentage a marketplace keeps from each transaction.",
+  "lesson": "homejoy"
+ },
+ {
+  "term": "Unit economics",
+  "def": "Whether you make or lose money on one customer or one order.",
+  "lesson": "unit-economics"
+ },
+ {
+  "term": "Up-front contract",
+  "def": "An agreement at the start of a meeting about time, agenda and possible outcomes.",
+  "lesson": "spin-and-sandler"
+ },
+ {
+  "term": "Valuation",
+  "def": "The price investors put on the whole company.",
+  "lesson": "bootstrap-vs-vc"
+ },
+ {
+  "term": "Value equation",
+  "def": "Hormozi's way of thinking about an offer: outcome and likelihood against time and effort.",
+  "lesson": "offer-framing"
+ },
+ {
+  "term": "Vesting",
+  "def": "Earning your equity over time.",
+  "lesson": "equity"
+ },
+ {
+  "term": "Wedge",
+  "def": "A narrow first product or customer group that opens the way to a larger market.",
+  "lesson": "why-sales"
+ },
+ {
+  "term": "YC",
+  "def": "Y Combinator, a startup investor and accelerator in the United States.",
+  "lesson": "researching-startups"
+ }
+]
